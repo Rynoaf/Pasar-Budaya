@@ -1,0 +1,369 @@
+v<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pasar Budaya Nusantara - Platform digital wisata belanja budaya Indonesia">
+  <title>Pasar Budaya Nusantara — Wisata Belanja Budaya</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR (STICKY) ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand">
+        <img src="img/logo.png" alt="Logo" class="brand-logo">
+        <span>PasarBudaya</span>
+      </a>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#info">Info</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#destinasi">Destinasi</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#komunitas">Komunitas</a></li>
+        <li><a href="#reservasi">Reservasi</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO / HEADER ========== -->
+  <header id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <img src="img/logo.png" alt="Logo Pasar Budaya" class="hero-logo" data-aos="zoom-in">
+      <p class="hero-eyebrow" data-aos="fade-up">Digital Tourism · Wisata Belanja Budaya</p>
+      <h1 data-aos="fade-up" data-aos-delay="100">Pasar Budaya<br>Nusantara</h1>
+      <p class="hero-sub" data-aos="fade-up" data-aos-delay="200">
+        Jelajahi kekayaan budaya Indonesia lewat belanja autentik — batik, tenun, ukiran, hingga kuliner tradisional dari 34 provinsi.
+      </p>
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+        <a href="#destinasi" class="btn-primary">Mulai Jelajah</a>
+        <a href="#galeri" class="btn-outline">Lihat Galeri</a>
+      </div>
+      <div class="hero-scroll" data-aos="fade-up" data-aos-delay="500">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== INFO / DASHBOARD ========== -->
+  <section id="info" class="section info-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Tentang Kami</span>
+        <h2 class="section-title">Platform Wisata Belanja Budaya</h2>
+        <p class="section-desc">
+          Pasar Budaya Nusantara menghubungkan wisatawan dengan pengrajin lokal
+          dari seluruh Indonesia — mendukung ekonomi kreatif sekaligus melestarikan warisan budaya.
+        </p>
+      </div>
+
+      <div class="dashboard">
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="0">
+          <h3 class="stat-number" data-target="120">0</h3>
+          <p>UMKM Terdaftar</p>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+          <h3 class="stat-number" data-target="34">0</h3>
+          <p>Provinsi</p>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="stat-number" data-target="15000" data-suffix="+">0</h3>
+          <p>Wisatawan</p>
+        </div>
+        <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+          <h3 class="stat-number" data-target="49" data-decimal="true">0</h3>
+          <p>Rating Pengunjung</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DESTINASI UNGGULAN ========== -->
+  <section id="destinasi" class="section destinasi-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Destinasi</span>
+        <h2 class="section-title">Destinasi Unggulan</h2>
+        <p class="section-desc">Tiga pusat budaya belanja terbaik pilihan wisatawan.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card" data-aos="fade-up" data-aos-delay="0">
+          <div class="card-img-wrap">
+            <img src="img/galeri1.jpg" alt="Batik Solo">
+            <span class="card-badge">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <h3>Kampung Batik Solo</h3>
+            <p>Batik tulis langsung dari pengrajin Laweyan dengan motif klasik Surakarta.</p>
+            <a href="#galeri" class="link-detail">Lihat Detail <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-img-wrap">
+            <img src="img/galeri2.jpg" alt="Tenun Sumba">
+            <span class="card-badge">Warisan</span>
+          </div>
+          <div class="card-body">
+            <h3>Tenun Ikat Sumba</h3>
+            <p>Kain tenun khas Sumba Timur dengan motif warisan leluhur Marapu.</p>
+            <a href="#galeri" class="link-detail">Lihat Detail <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="card" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-img-wrap">
+            <img src="img/galeri3.jpg" alt="Pasar Seni Ubud">
+            <span class="card-badge">Populer</span>
+          </div>
+          <div class="card-body">
+            <h3>Pasar Seni Ubud</h3>
+            <p>Kerajinan tangan khas Bali dari seniman lokal di jantung Ubud.</p>
+            <a href="#galeri" class="link-detail">Lihat Detail <span>→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALERI MULTIMEDIA ========== -->
+  <section id="galeri" class="section galeri-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Galeri</span>
+        <h2 class="section-title">Galeri Budaya</h2>
+        <p class="section-desc">Klik gambar untuk memperbesar.</p>
+      </div>
+
+      <div class="galeri-grid">
+        <div class="galeri-item" data-aos="zoom-in" data-aos-delay="0" onclick="bukaModal(this)">
+          <img src="img/galeri1.jpg" alt="Batik">
+          <div class="galeri-caption">Batik Tulis</div>
+        </div>
+        <div class="galeri-item" data-aos="zoom-in" data-aos-delay="50" onclick="bukaModal(this)">
+          <img src="img/galeri2.jpg" alt="Tenun">
+          <div class="galeri-caption">Tenun Ikat</div>
+        </div>
+        <div class="galeri-item" data-aos="zoom-in" data-aos-delay="100" onclick="bukaModal(this)">
+          <img src="img/galeri3.jpg" alt="Ukiran">
+          <div class="galeri-caption">Ukiran Kayu</div>
+        </div>
+        <div class="galeri-item" data-aos="zoom-in" data-aos-delay="150" onclick="bukaModal(this)">
+          <img src="img/galeri4.jpg" alt="Wayang">
+          <div class="galeri-caption">Wayang Kulit</div>
+        </div>
+        <div class="galeri-item" data-aos="zoom-in" data-aos-delay="200" onclick="bukaModal(this)">
+          <img src="img/galeri5.jpg" alt="Keramik">
+          <div class="galeri-caption">Keramik</div>
+        </div>
+        <div class="galeri-item" data-aos="zoom-in" data-aos-delay="250" onclick="bukaModal(this)">
+          <img src="img/galeri6.jpg" alt="Anyaman">
+          <div class="galeri-caption">Anyaman</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Layanan</span>
+        <h2 class="section-title">Layanan Kami</h2>
+        <p class="section-desc">Dukungan penuh untuk pengalaman belanja budaya terbaik.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-icon">🛒</div>
+          <h3>Pemesanan Online</h3>
+          <p>Booking produk budaya secara real-time dari mana saja.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon">🎧</div>
+          <h3>Virtual Tour</h3>
+          <p>Jelajahi pasar budaya secara virtual 360° sebelum berkunjung.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon">🚚</div>
+          <h3>Pengiriman Aman</h3>
+          <p>Kemasan khusus untuk produk seni & budaya yang rapuh.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== KOMUNITAS LOKAL ========== -->
+  <section id="komunitas" class="section komunitas-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Komunitas</span>
+        <h2 class="section-title">Komunitas Lokal</h2>
+        <p class="section-desc">Berkolaborasi langsung dengan pengrajin & seniman daerah.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="team-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="team-avatar">🎨</div>
+          <h3>Paguyuban Batik Laweyan</h3>
+          <p class="team-specialty">Batik Tulis · Solo</p>
+          <a href="mailto:batik@pasarbudaya.id" class="team-contact">Hubungi →</a>
+        </div>
+        <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="team-avatar">🧵</div>
+          <h3>Tenun Mama Sumba</h3>
+          <p class="team-specialty">Tenun Ikat · NTT</p>
+          <a href="mailto:sumba@pasarbudaya.id" class="team-contact">Hubungi →</a>
+        </div>
+        <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="team-avatar">🪵</div>
+          <h3>Seniman Ukir Jepara</h3>
+          <p class="team-specialty">Ukiran Kayu · Jepara</p>
+          <a href="mailto:jepara@pasarbudaya.id" class="team-contact">Hubungi →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FORM RESERVASI ========== -->
+  <section id="reservasi" class="section reservasi-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Reservasi</span>
+        <h2 class="section-title">Reservasi Kunjungan</h2>
+        <p class="section-desc">Isi formulir di bawah untuk memesan kunjungan ke destinasi budaya.</p>
+      </div>
+
+      <form id="formReservasi" class="form-reservasi" data-aos="fade-up">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" required placeholder="Masukkan nama lengkap">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="email@contoh.com">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="tgl">Tanggal Kunjungan</label>
+            <input type="date" id="tgl" name="tgl" required>
+          </div>
+          <div class="form-group">
+            <label for="destinasi">Pilih Destinasi</label>
+            <select id="destinasi" name="destinasi" required>
+              <option value="">-- Pilih Destinasi --</option>
+              <option>Kampung Batik Solo</option>
+              <option>Tenun Ikat Sumba</option>
+              <option>Pasar Seni Ubud</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="pesan">Catatan Tambahan</label>
+          <textarea id="pesan" name="pesan" rows="3" placeholder="Jumlah pengunjung, kebutuhan khusus, dll."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary btn-full">Kirim Reservasi</button>
+      </form>
+
+      <div id="hasilReservasi" class="hasil-reservasi"></div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">Kontak</span>
+        <h2 class="section-title">Hubungi Kami</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-item" data-aos="fade-up" data-aos-delay="0">
+          <div class="contact-icon">✉️</div>
+          <h4>Email</h4>
+          <a href="mailto:info@pasarbudaya.id">info@pasarbudaya.id</a>
+        </div>
+        <div class="contact-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="contact-icon">📱</div>
+          <h4>Instagram</h4>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener">@pasarbudayanusantara</a>
+        </div>
+        <div class="contact-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="contact-icon">🌏</div>
+          <h4>Mitra Resmi</h4>
+          <a href="https://www.indonesia.travel" target="_blank" rel="noopener">Wonderful Indonesia</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="img/logo.png" alt="Logo" class="footer-logo">
+        <h3>PasarBudaya Nusantara</h3>
+        <p>Platform digital wisata belanja budaya Indonesia — mendukung UMKM, melestarikan warisan.</p>
+      </div>
+      <div>
+        <h4>Link Tambahan</h4>
+        <ul>
+          <li><a href="https://www.indonesia.travel" target="_blank" rel="noopener">Wonderful Indonesia</a></li>
+          <li><a href="https://kemenparekraf.go.id" target="_blank" rel="noopener">Kemenparekraf</a></li>
+          <li><a href="https://www.tokopedia.com" target="_blank" rel="noopener">Mitra Marketplace</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#galeri">Galeri</a></li>
+          <li><a href="#destinasi">Destinasi</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ikuti Kami</h4>
+        <ul>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.youtube.com" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Pasar Budaya Nusantara · UTS Web Design TAIE-25 · Yohanes Eka Wibawa, S.T., M.Eng.</p>
+  </footer>
+
+  <!-- Modal Galeri -->
+  <div id="modal" class="modal">
+    <span class="close" onclick="tutupModal()">&times;</span>
+    <img id="modalImg" class="modal-content" alt="Preview">
+  </div>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>AOS.init({ duration: 800, once: true, offset: 80 });</script>
+  <script src="js/script.js"></script>
+</body>
+</html>
