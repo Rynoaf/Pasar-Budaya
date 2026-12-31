@@ -1,8 +1,3 @@
-/* ============================================
-   PASAR BUDAYA NUSANTARA - MAIN STYLESHEET
-   Bootstrap 5 Override + 5 Regional Theme Animations
-   ============================================ */
-
 :root {
   --coklat: #6b3e26;
   --coklat-dark: #4a2a18;
@@ -24,9 +19,7 @@
   --transition: all 0.32s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-html {
-  scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
   font-family: var(--font-isi);
@@ -36,19 +29,10 @@ body {
   overflow-x: hidden;
 }
 
-.font-judul {
-  font-family: var(--font-judul);
-}
+.font-judul { font-family: var(--font-judul); }
+.bg-krem { background-color: var(--krem) !important; }
+.text-coklat { color: var(--coklat) !important; }
 
-.bg-krem {
-  background-color: var(--krem) !important;
-}
-
-.text-coklat {
-  color: var(--coklat) !important;
-}
-
-/* ===== CANVAS EFEK PARTIKEL VEKTOR DAERAH ===== */
 #regionEffectCanvas {
   position: fixed;
   inset: 0;
@@ -58,7 +42,6 @@ body {
   z-index: 1060;
 }
 
-/* ===== BANNER INDIKATOR WILAYAH AKTIF ===== */
 .region-toast-banner {
   position: fixed;
   top: 82px;
@@ -84,7 +67,6 @@ body {
   transform: translateX(-50%) translateY(0);
 }
 
-/* ===== NAVBAR ===== */
 .custom-navbar {
   background: rgba(31, 21, 16, 0.96);
   backdrop-filter: blur(10px);
@@ -138,7 +120,6 @@ body {
   color: var(--gelap) !important;
 }
 
-/* ===== BUTTONS ===== */
 .btn-gold {
   background-color: var(--emas);
   color: var(--gelap);
@@ -166,7 +147,6 @@ body {
   color: var(--gelap);
 }
 
-/* ===== HERO ===== */
 .hero {
   position: relative;
   min-height: 94vh;
@@ -236,15 +216,8 @@ body {
   50% { opacity: 1; transform: scaleY(1); }
 }
 
-/* ===== SECTION GENERAL ===== */
-.section {
-  padding: 92px 0;
-}
-
-.section-header {
-  max-width: 720px;
-  margin-bottom: 52px;
-}
+.section { padding: 92px 0; }
+.section-header { max-width: 720px; margin-bottom: 52px; }
 
 .section-tag {
   display: inline-block;
@@ -267,15 +240,9 @@ body {
   margin-bottom: 14px;
 }
 
-.section-desc {
-  color: var(--abu);
-  font-size: 0.98rem;
-}
+.section-desc { color: var(--abu); font-size: 0.98rem; }
 
-/* ===== INFO / DASHBOARD ===== */
-.info-section {
-  background: var(--putih);
-}
+.info-section { background: var(--putih); }
 
 .stat-card {
   background: var(--krem);
@@ -292,10 +259,7 @@ body {
   box-shadow: var(--shadow-md);
 }
 
-.stat-icon {
-  font-size: 1.5rem;
-  color: var(--emas);
-}
+.stat-icon { font-size: 1.5rem; color: var(--emas); }
 
 .stat-card h3 {
   font-family: var(--font-judul);
@@ -313,11 +277,7 @@ body {
   font-weight: 500;
 }
 
-/* ===== DESTINASI & 5 REGIONAL THEME MORPHING ===== */
-.destinasi-section {
-  background: var(--krem);
-  transition: background-color 0.45s ease;
-}
+.destinasi-section { background: var(--krem); transition: background-color 0.45s ease; }
 
 .destinasi-section[data-active-region="jawa"] {
   --region-accent: #c9a227;
@@ -325,10 +285,16 @@ body {
   background: linear-gradient(180deg, #faf6ef 0%, #f5ece0 100%);
 }
 
-.destinasi-section[data-active-region="bali-ntt"] {
+.destinasi-section[data-active-region="bali"] {
   --region-accent: #d63031;
   --region-secondary: #231815;
   background: linear-gradient(180deg, #faf6ef 0%, #f9ebe8 100%);
+}
+
+.destinasi-section[data-active-region="ntt"] {
+  --region-accent: #b45309;
+  --region-secondary: #7c2d12;
+  background: linear-gradient(180deg, #faf6ef 0%, #f7ece1 100%);
 }
 
 .destinasi-section[data-active-region="sumatra"] {
@@ -349,7 +315,6 @@ body {
   background: linear-gradient(180deg, #faf6ef 0%, #f7efe2 100%);
 }
 
-/* Watermark Ornamen SVG Daerah di Sudut Latar */
 .region-watermark {
   position: absolute;
   right: -10px;
@@ -377,8 +342,8 @@ body {
   background: var(--putih);
   color: var(--coklat);
   border-radius: 50px;
-  padding: 7px 16px;
-  font-size: 0.85rem;
+  padding: 7px 15px;
+  font-size: 0.84rem;
   font-weight: 500;
   transition: var(--transition);
 }
@@ -410,7 +375,6 @@ body {
   color: var(--putih);
 }
 
-/* Card Destinasi + Staggered Entrance */
 .destinasi-card {
   background: var(--putih);
   border-radius: var(--radius);
@@ -422,14 +386,8 @@ body {
 }
 
 @keyframes cardReveal {
-  from {
-    opacity: 0;
-    transform: translateY(18px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
+  from { opacity: 0; transform: translateY(18px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 .destinasi-card:hover {
@@ -438,22 +396,9 @@ body {
   box-shadow: var(--shadow-lg);
 }
 
-.card-img-wrap {
-  position: relative;
-  height: 220px;
-  overflow: hidden;
-}
-
-.card-img-wrap img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.55s ease;
-}
-
-.destinasi-card:hover .card-img-wrap img {
-  transform: scale(1.07);
-}
+.card-img-wrap { position: relative; height: 220px; overflow: hidden; }
+.card-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s ease; }
+.destinasi-card:hover .card-img-wrap img { transform: scale(1.07); }
 
 .card-region-badge {
   position: absolute;
@@ -499,10 +444,7 @@ body {
   font-weight: 700;
 }
 
-/* ===== GALERI ===== */
-.galeri-section {
-  background: var(--putih);
-}
+.galeri-section { background: var(--putih); }
 
 .galeri-filter-btn {
   border: 1.5px solid var(--krem-dark);
@@ -530,16 +472,8 @@ body {
   box-shadow: var(--shadow-sm);
 }
 
-.galeri-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.55s ease;
-}
-
-.galeri-item:hover img {
-  transform: scale(1.09);
-}
+.galeri-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s ease; }
+.galeri-item:hover img { transform: scale(1.09); }
 
 .galeri-caption {
   position: absolute;
@@ -554,14 +488,9 @@ body {
   transition: var(--transition);
 }
 
-.galeri-item:hover .galeri-caption {
-  opacity: 1;
-}
+.galeri-item:hover .galeri-caption { opacity: 1; }
 
-/* ===== SERVICES ===== */
-.services-section {
-  background: var(--krem);
-}
+.services-section { background: var(--krem); }
 
 .service-card {
   background: var(--putih);
@@ -582,37 +511,14 @@ body {
 }
 
 .service-card:hover h3,
-.service-card:hover p {
-  color: var(--putih);
-}
+.service-card:hover p { color: var(--putih); }
+.service-card:hover .btn-outline-gold { background: var(--emas); color: var(--gelap); }
 
-.service-card:hover .btn-outline-gold {
-  background: var(--emas);
-  color: var(--gelap);
-}
+.service-icon { font-size: 2.6rem; color: var(--emas); margin-bottom: 14px; }
+.service-card h3 { font-family: var(--font-judul); font-size: 1.28rem; color: var(--coklat); margin-bottom: 10px; }
+.service-card p { color: var(--abu); font-size: 0.92rem; }
 
-.service-icon {
-  font-size: 2.6rem;
-  color: var(--emas);
-  margin-bottom: 14px;
-}
-
-.service-card h3 {
-  font-family: var(--font-judul);
-  font-size: 1.28rem;
-  color: var(--coklat);
-  margin-bottom: 10px;
-}
-
-.service-card p {
-  color: var(--abu);
-  font-size: 0.92rem;
-}
-
-/* ===== KOMUNITAS ===== */
-.komunitas-section {
-  background: var(--putih);
-}
+.komunitas-section { background: var(--putih); }
 
 .team-card {
   background: var(--krem);
@@ -645,34 +551,12 @@ body {
   font-size: 1.65rem;
 }
 
-.team-card h3 {
-  font-family: var(--font-judul);
-  font-size: 1.15rem;
-  color: var(--coklat);
-  font-weight: 700;
-}
+.team-card h3 { font-family: var(--font-judul); font-size: 1.15rem; color: var(--coklat); font-weight: 700; }
+.team-specialty { font-size: 0.85rem; color: var(--emas); font-weight: 600; margin-bottom: 10px; }
+.team-contact { color: var(--coklat); font-weight: 600; font-size: 0.9rem; }
+.team-contact:hover { color: var(--emas); }
 
-.team-specialty {
-  font-size: 0.85rem;
-  color: var(--emas);
-  font-weight: 600;
-  margin-bottom: 10px;
-}
-
-.team-contact {
-  color: var(--coklat);
-  font-weight: 600;
-  font-size: 0.9rem;
-}
-
-.team-contact:hover {
-  color: var(--emas);
-}
-
-/* ===== FORM RESERVASI ===== */
-.reservasi-section {
-  background: var(--krem);
-}
+.reservasi-section { background: var(--krem); }
 
 .form-reservasi {
   background: var(--putih);
@@ -715,20 +599,14 @@ body {
   box-shadow: var(--shadow-md);
 }
 
-.hasil-reservasi.show {
-  display: block;
-  animation: slideIn 0.4s ease;
-}
+.hasil-reservasi.show { display: block; animation: slideIn 0.4s ease; }
 
 @keyframes slideIn {
   from { opacity: 0; transform: translateY(-10px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
-/* ===== CONTACT ===== */
-.contact-section {
-  background: var(--putih);
-}
+.contact-section { background: var(--putih); }
 
 .contact-item {
   background: var(--krem);
@@ -739,78 +617,19 @@ body {
   transition: var(--transition);
 }
 
-.contact-item:hover {
-  transform: translateY(-5px);
-  border-color: var(--emas);
-  box-shadow: var(--shadow-md);
-}
+.contact-item:hover { transform: translateY(-5px); border-color: var(--emas); box-shadow: var(--shadow-md); }
+.contact-icon { font-size: 2.1rem; color: var(--emas); margin-bottom: 10px; }
+.contact-item h4 { font-family: var(--font-judul); font-size: 1.1rem; color: var(--coklat); }
+.contact-item a { color: var(--coklat); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+.contact-item a:hover { color: var(--emas); text-decoration: underline; }
 
-.contact-icon {
-  font-size: 2.1rem;
-  color: var(--emas);
-  margin-bottom: 10px;
-}
-
-.contact-item h4 {
-  font-family: var(--font-judul);
-  font-size: 1.1rem;
-  color: var(--coklat);
-}
-
-.contact-item a {
-  color: var(--coklat);
-  font-weight: 600;
-  font-size: 0.9rem;
-  text-decoration: none;
-}
-
-.contact-item a:hover {
-  color: var(--emas);
-  text-decoration: underline;
-}
-
-/* ===== FOOTER ===== */
-.footer {
-  background: var(--gelap);
-  color: #c2bbb4;
-  padding: 68px 0 26px;
-}
-
-.footer-logo {
-  width: 44px;
-  height: 44px;
-  object-fit: cover;
-  border: 1.5px solid var(--emas);
-}
-
-.footer h3,
-.footer h4 {
-  font-family: var(--font-judul);
-  color: var(--emas);
-  font-size: 1.12rem;
-  margin-bottom: 14px;
-}
-
-.footer ul {
-  list-style: none;
-}
-
-.footer ul li {
-  margin: 8px 0;
-}
-
-.footer ul a {
-  color: #c2bbb4;
-  text-decoration: none;
-  font-size: 0.88rem;
-  transition: var(--transition);
-  display: inline-block;
-}
-
-.footer ul a:hover {
-  color: var(--emas);
-  transform: translateX(4px);
-}
+.footer { background: var(--gelap); color: #c2bbb4; padding: 68px 0 26px; }
+.footer-logo { width: 44px; height: 44px; object-fit: cover; border: 1.5px solid var(--emas); }
+.footer h3, .footer h4 { font-family: var(--font-judul); color: var(--emas); font-size: 1.12rem; margin-bottom: 14px; }
+.footer ul { list-style: none; }
+.footer ul li { margin: 8px 0; }
+.footer ul a { color: #c2bbb4; text-decoration: none; font-size: 0.88rem; transition: var(--transition); display: inline-block; }
+.footer ul a:hover { color: var(--emas); transform: translateX(4px); }
 
 .copyright {
   text-align: center;
@@ -821,23 +640,193 @@ body {
   color: #8f8780;
 }
 
-/* ===== RESPONSIVE ===== */
+.chatbot-fab {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid var(--emas);
+  background: linear-gradient(135deg, var(--gelap) 0%, var(--coklat) 100%);
+  color: var(--emas-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 28px rgba(31, 21, 16, 0.38);
+  z-index: 1080;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.chatbot-fab:hover { transform: scale(1.08) translateY(-3px); color: var(--putih); }
+
+.chatbot-fab-pulse {
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid var(--emas);
+  opacity: 0;
+  animation: fabPulse 2.4s infinite;
+  pointer-events: none;
+}
+
+@keyframes fabPulse {
+  0% { transform: scale(0.95); opacity: 0.7; }
+  100% { transform: scale(1.38); opacity: 0; }
+}
+
+.chatbot-window {
+  position: fixed;
+  bottom: 96px;
+  right: 24px;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  height: 490px;
+  max-height: calc(100vh - 130px);
+  background: var(--krem);
+  border-radius: 18px;
+  border: 1.5px solid var(--emas);
+  box-shadow: 0 18px 48px rgba(31, 21, 16, 0.32);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 1085;
+  opacity: 0;
+  transform: translateY(20px) scale(0.96);
+  pointer-events: none;
+  transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.chatbot-window.open { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
+
+.chatbot-header {
+  background: linear-gradient(135deg, var(--gelap) 0%, var(--coklat-dark) 100%);
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(201, 162, 39, 0.35);
+}
+
+.chatbot-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(201, 162, 39, 0.2);
+  border: 1px solid var(--emas);
+  color: var(--emas-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+}
+
+.online-dot { display: inline-block; width: 7px; height: 7px; background: #22c55e; border-radius: 50%; margin-right: 4px; }
+
+.chatbot-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--krem);
+}
+
+.chat-msg {
+  max-width: 86%;
+  padding: 10px 13px;
+  border-radius: 14px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  animation: slideIn 0.25s ease;
+}
+
+.chat-msg.bot {
+  align-self: flex-start;
+  background: var(--putih);
+  color: var(--gelap);
+  border: 1px solid var(--krem-dark);
+  border-bottom-left-radius: 4px;
+}
+
+.chat-msg.user {
+  align-self: flex-end;
+  background: var(--coklat);
+  color: var(--putih);
+  border-bottom-right-radius: 4px;
+}
+
+.chat-action-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 12px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  border-radius: 50px;
+  background: var(--emas);
+  color: var(--gelap);
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.chat-action-btn:hover { background: var(--emas-light); }
+
+.typing-dots { display: inline-flex; gap: 4px; align-items: center; padding: 4px 2px; }
+.typing-dots span { width: 6px; height: 6px; background: var(--abu); border-radius: 50%; animation: typingBounce 1.2s infinite ease-in-out; }
+.typing-dots span:nth-child(2) { animation-delay: 0.15s; }
+.typing-dots span:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes typingBounce {
+  0%, 80%, 100% { transform: scale(0.7); opacity: 0.5; }
+  40% { transform: scale(1.1); opacity: 1; }
+}
+
+.chatbot-quick-replies {
+  padding: 8px 12px;
+  background: var(--putih);
+  border-top: 1px solid var(--krem-dark);
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.chatbot-quick-replies::-webkit-scrollbar { display: none; }
+
+.quick-reply-chip {
+  white-space: nowrap;
+  font-size: 0.74rem;
+  padding: 5px 11px;
+  border-radius: 50px;
+  border: 1px solid var(--emas);
+  background: var(--krem);
+  color: var(--coklat);
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.quick-reply-chip:hover { background: var(--emas); color: var(--gelap); }
+
+.chatbot-input-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--putih);
+  border-top: 1px solid var(--krem-dark);
+}
+
+.chatbot-send-btn { width: 36px; height: 36px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+
 @media (max-width: 768px) {
-  .hero {
-    background-attachment: scroll;
-    min-height: 86vh;
-  }
-  .section {
-    padding: 68px 0;
-  }
-  .form-reservasi {
-    padding: 24px 18px;
-  }
-  .region-toast-banner {
-    font-size: 0.78rem;
-    padding: 8px 16px;
-    max-width: 92vw;
-    white-space: normal;
-    text-align: center;
-  }
+  .hero { background-attachment: scroll; min-height: 86vh; }
+  .section { padding: 68px 0; }
+  .form-reservasi { padding: 24px 18px; }
+  .region-toast-banner { font-size: 0.78rem; padding: 8px 16px; max-width: 92vw; white-space: normal; text-align: center; }
+  .chatbot-fab { bottom: 16px; right: 16px; width: 54px; height: 54px; }
+  .chatbot-window { bottom: 80px; right: 16px; }
 }
