@@ -1,11 +1,3 @@
-/* ============================================
-   PASAR BUDAYA NUSANTARA - ADVANCED ES6+ JS
-   OOP Architecture, LocalStorage State, & Detailed SVG Vector Particle System
-   ============================================ */
-
-/**
- * 1. DATA 7 SENTRA WISATA BELANJA & KOMUNITAS UMKM NYATA (5 WILAYAH NUSANTARA)
- */
 const SENTRA_BUDAYA_DATA = [
   {
     id: 'laweyan-solo',
@@ -17,7 +9,7 @@ const SENTRA_BUDAYA_DATA = [
     alamat: 'Kel. Laweyan, Kec. Laweyan, Kota Surakarta, Jawa Tengah',
     jamBuka: '08.00 – 17.00 WIB',
     iconClass: 'bi-brush-fill',
-    image: 'img/galeri1.jpg',
+    image: 'img/laweyan_2.jpg',
     fallbackImage: 'https://placehold.co/600x400/6b3e26/faf6ef?text=Kampung+Batik+Laweyan',
     badge: 'Sentra Bersejarah',
     deskripsi: 'Kawasan sentra batik tertua di Surakarta dengan arsitektur rumah saudagar Jawa-Eropa serta puluhan showroom pengrajin batik tulis dan cap asli.',
@@ -33,7 +25,7 @@ const SENTRA_BUDAYA_DATA = [
     alamat: 'Desa Mulyoharjo, Kec. Jepara, Kab. Jepara, Jawa Tengah',
     jamBuka: '08.00 – 16.30 WIB',
     iconClass: 'bi-hammer',
-    image: 'img/galeri4.jpg',
+    image: 'img/jepara.webp',
     fallbackImage: 'https://placehold.co/600x400/4a2a18/faf6ef?text=Sentra+Ukir+Jepara',
     badge: 'Kriya Ukir Jati',
     deskripsi: 'Pusat pengrajin seni pahat dan relief kayu jati di Jepara yang mewarisi teknik ukir tradisional turun-temurun untuk dekorasi maupun furnitur seni.',
@@ -42,14 +34,14 @@ const SENTRA_BUDAYA_DATA = [
   {
     id: 'pasar-ubud-bali',
     name: 'Pasar Seni Ubud, Gianyar',
-    region: 'bali-ntt',
-    regionLabel: 'Bali & Nusa Tenggara · Bali',
+    region: 'bali',
+    regionLabel: 'Bali · Gianyar',
     paguyuban: 'Komunitas Perajin & Pedagang Pasar Seni Ubud',
     kriya: 'Anyaman, Lukisan, Ukiran & Kriya Bali',
     alamat: 'Jl. Raya Ubud No.35, Ubud, Kab. Gianyar, Bali',
     jamBuka: '08.00 – 18.00 WITA',
     iconClass: 'bi-shop-window',
-    image: 'img/galeri3.jpg',
+    image: 'img/Ubud_2.jpeg',
     fallbackImage: 'https://placehold.co/600x400/8b2635/faf6ef?text=Pasar+Seni+Ubud',
     badge: 'Ikon Seni Bali',
     deskripsi: 'Pasar seni tradisional di jantung Ubud (berseberangan dengan Puri Saren Agung) yang menghimpun karya anyaman ata, ukiran, dan lukisan seniman Gianyar.',
@@ -58,14 +50,14 @@ const SENTRA_BUDAYA_DATA = [
   {
     id: 'prailiu-sumba',
     name: 'Kampung Adat Prailiu, Sumba Timur',
-    region: 'bali-ntt',
-    regionLabel: 'Bali & Nusa Tenggara · NTT',
+    region: 'ntt',
+    regionLabel: 'NTT · Sumba Timur',
     paguyuban: 'Kelompok Tenun Ikat Kampung Adat Prailiu',
     kriya: 'Kain Tenun Ikat Motif Marapu',
     alamat: 'Kel. Prailiu, Kec. Kambera, Waingapu, Sumba Timur, NTT',
     jamBuka: '09.00 – 17.00 WITA',
     iconClass: 'bi-scissors',
-    image: 'img/galeri2.jpg',
+    image: 'img/prailiu.jpg',
     fallbackImage: 'https://placehold.co/600x400/7a2323/faf6ef?text=Tenun+Ikat+Prailiu',
     badge: 'Wastra Leluhur',
     deskripsi: 'Kampung adat di Waingapu di mana para mama penenun memproduksi kain tenun ikat Sumba dengan pewarna alami akar mengkudu dan daun nila.',
@@ -81,27 +73,27 @@ const SENTRA_BUDAYA_DATA = [
     alamat: 'Kel. Tuan Kentang, Kec. Jakabaring, Kota Palembang, Sumsel',
     jamBuka: '08.30 – 17.00 WIB',
     iconClass: 'bi-gem',
-    image: 'img/galeri6.jpg',
+    image: 'img/palembang.jpg',
     fallbackImage: 'https://placehold.co/600x400/9e1b32/faf6ef?text=Songket+Palembang',
     badge: 'Wastra Sriwijaya',
     deskripsi: 'Sentra pengrajin wastra khas Palembang di tepian Sungai Musi yang melestarikan tenun songket benang emas dan kain jumputan pewarna alam.',
     aktivitas: ['Melihat alat tenun bukan mesin (ATBM) songket', 'Belanja songket lepus, tajung, dan jumputan', 'Wisata edukasi kerajinan tepian Musi']
   },
   {
-    id: 'lok-baintan-banjar',
-    name: 'Pasar Terapung Lok Baintan, Banjar',
+    id: 'martapura-intan',
+    name: 'Pasar Intan Martapura, Banjar',
     region: 'kalimantan',
     regionLabel: 'Kalimantan · Kalimantan Selatan',
-    paguyuban: 'Komunitas Pedagang Jukung & Kriya Purun Lok Baintan',
-    kriya: 'Anyaman Purun, Tanggui & Kain Sasirangan',
-    alamat: 'Desa Sungai Pinang, Kec. Sungai Tabuk, Kab. Banjar, Kalsel',
-    jamBuka: '05.30 – 09.30 WITA',
-    iconClass: 'bi-water',
-    image: 'img/galeri6.jpg',
-    fallbackImage: 'https://placehold.co/600x400/154c39/faf6ef?text=Pasar+Terapung+Lok+Baintan',
-    badge: 'Budaya Sungai Borneo',
-    deskripsi: 'Pasar tradisional di atas perahu jukung di Sungai Martapura tempat wisatawan berbelanja kerajinan anyaman purun, topi tanggui, dan hasil bumi lokal.',
-    aktivitas: ['Wisata belanja di atas perahu kelotok', 'Membeli anyaman purun & kain sasirangan Banjar', 'Interaksi budaya sungai khas Kalimantan Selatan']
+    paguyuban: 'Paguyuban Penggosok & Pedagang Permata Martapura',
+    kriya: 'Intan, Batu Mulia & Perhiasan Tradisional',
+    alamat: 'Jl. Ahmad Yani KM 40, Martapura, Kab. Banjar, Kalimantan Selatan',
+    jamBuka: '08.30 – 17.00 WITA',
+    iconClass: 'bi-gem',
+    image: 'img/martapura.jpg',
+    fallbackImage: 'https://placehold.co/600x400/154c39/faf6ef?text=Pasar+Intan+Martapura',
+    badge: 'Permata Borneo',
+    deskripsi: 'Pusat perdagangan dan penggosokan intan, berlian, serta batu mulia legendaris di Kalimantan Selatan yang menjadi ikon wisata belanja perhiasan Nusantara.',
+    aktivitas: ['Belanja intan, berlian & batu mulia asli Kalimantan', 'Melihat proses penggosokan dan pemolesan batu permata', 'Konsultasi keaslian permata bersama pengrajin lokal']
   },
   {
     id: 'kampung-asei-jayapura',
@@ -113,7 +105,7 @@ const SENTRA_BUDAYA_DATA = [
     alamat: 'Pulau Asei, Kec. Sentani Timur, Kab. Jayapura, Papua',
     jamBuka: '09.00 – 17.00 WIT',
     iconClass: 'bi-palette2',
-    image: 'img/galeri5.jpg',
+    image: 'img/asei.jpeg',
     fallbackImage: 'https://placehold.co/600x400/3b2314/faf6ef?text=Kampung+Seni+Asei+Sentani',
     badge: 'Kriya Tanah Papua',
     deskripsi: 'Kampung pulau di Danau Sentani yang menjadi pusat pelestarian seni lukis di atas kulit kayu pohon kombouw serta rajutan tas tradisional Noken Papua.',
@@ -147,22 +139,25 @@ const GALERI_ITEMS_DATA = [
     desc: 'Kriya tatahan kulit kerbau yang dipadukan dengan seni sungging warna tradisional Jawa.'
   },
   {
-    title: 'Keramik & Kriya Lukis Nusantara',
-    subtitle: 'Kriya Tradisional · Nusantara & Papua',
+    title: 'Lukisan Kulit Kayu Khombow',
+    subtitle: 'Kriya Lukis · Danau Sentani, Papua',
     img: 'img/galeri5.jpg',
-    desc: 'Kerajinan dekoratif bermotif etnik hasil karya seniman dan pengrajin daerah.'
+    desc: 'Seni lukis tradisional masyarakat Pulau Asei di atas kulit pohon kombouw dengan motif khas Danau Sentani.'
   },
   {
     title: 'Anyaman Serat Alam & Purun',
     subtitle: 'Kriya Anyam · Nusantara & Kalimantan',
     img: 'img/galeri6.jpg',
     desc: 'Anyaman tangan berbahan bambu, rotan, dan purun ramah lingkungan karya pengrajin desa wisata.'
+  },
+  {
+    title: 'Intan & Permata Martapura',
+    subtitle: 'Kriya Permata · Banjar, Kalimantan Selatan',
+    img: 'img/galeri7.jpg',
+    desc: 'Koleksi intan, berlian, dan batu mulia hasil penggosokan serta kerajinan perhiasan khas Martapura.'
   }
 ];
 
-/**
- * 2. ILUSTRASI VEKTOR SVG DETAIL KHAS 5 WILAYAH NUSANTARA
- */
 const REGION_SVGS = {
   nusantara: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
     <circle cx="60" cy="60" r="46" fill="none" stroke="#c9a227" stroke-width="3" stroke-dasharray="6 4"/>
@@ -177,13 +172,8 @@ const REGION_SVGS = {
     <circle cx="60" cy="54" r="6" fill="#faf6ef" stroke="#5c3419" stroke-width="2"/>
     <path d="M60 74 C44 66, 36 52, 46 44 C52 40, 58 48, 54 56" fill="none" stroke="#5c3419" stroke-width="2.2"/>
     <path d="M60 74 C76 66, 84 52, 74 44 C68 40, 62 48, 66 56" fill="none" stroke="#5c3419" stroke-width="2.2"/>
-    <path d="M60 92 C40 84, 30 72, 40 64" fill="none" stroke="#5c3419" stroke-width="2.2"/>
-    <path d="M60 92 C80 84, 90 72, 80 64" fill="none" stroke="#5c3419" stroke-width="2.2"/>
     <polygon points="44,104 60,92 76,104" fill="#5c3419"/>
     <rect x="46" y="104" width="28" height="18" fill="#faf6ef" stroke="#5c3419" stroke-width="2"/>
-    <line x1="53" y1="104" x2="53" y2="122" stroke="#5c3419" stroke-width="1.8"/>
-    <line x1="60" y1="104" x2="60" y2="122" stroke="#5c3419" stroke-width="1.8"/>
-    <line x1="67" y1="104" x2="67" y2="122" stroke="#5c3419" stroke-width="1.8"/>
     <rect x="57" y="136" width="6" height="18" rx="2" fill="#5c3419"/>
   </svg>`,
 
@@ -199,31 +189,24 @@ const REGION_SVGS = {
     <path d="M34 72 C34 40, 56 24, 80 18 C104 24, 126 40, 126 72 Z" fill="#f59e0b" stroke="#1f1510" stroke-width="2.5"/>
     <polygon points="80,16 66,42 94,42" fill="#ffffff" stroke="#1f1510" stroke-width="2"/>
     <circle cx="80" cy="31" r="6" fill="#d63031" stroke="#1f1510" stroke-width="1.5"/>
-    <circle cx="52" cy="48" r="7" fill="#0ea5e9" stroke="#1f1510" stroke-width="1.5"/>
-    <circle cx="108" cy="48" r="7" fill="#0ea5e9" stroke="#1f1510" stroke-width="1.5"/>
-    <path d="M40 66 Q80 54 120 66 L116 76 Q80 65 44 76 Z" fill="#ffffff" stroke="#1f1510" stroke-width="2"/>
-    <path d="M24 84 Q14 102 32 114 L42 98 Z" fill="#4b5563" stroke="#1f1510" stroke-width="2"/>
-    <path d="M136 84 Q146 102 128 114 L118 98 Z" fill="#4b5563" stroke="#1f1510" stroke-width="2"/>
     <path d="M38 74 C32 98, 42 132, 80 138 C118 132, 128 98, 122 74 Q80 66 38 74 Z" fill="#dc2626" stroke="#1f1510" stroke-width="2.8"/>
-    <path d="M42 82 Q60 66 76 82" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
-    <path d="M118 82 Q100 66 84 82" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
     <circle cx="60" cy="90" r="12" fill="#ffffff" stroke="#1f1510" stroke-width="2.2"/>
-    <circle cx="60" cy="90" r="7" fill="#f59e0b"/>
-    <circle cx="60" cy="90" r="4.5" fill="#111111"/>
+    <circle cx="60" cy="90" r="5" fill="#111111"/>
     <circle cx="100" cy="90" r="12" fill="#ffffff" stroke="#1f1510" stroke-width="2.2"/>
-    <circle cx="100" cy="90" r="7" fill="#f59e0b"/>
-    <circle cx="100" cy="90" r="4.5" fill="#111111"/>
-    <ellipse cx="80" cy="100" rx="11" ry="7" fill="#b91c1c" stroke="#1f1510" stroke-width="2"/>
-    <circle cx="75" cy="101" r="2.5" fill="#111"/>
-    <circle cx="85" cy="101" r="2.5" fill="#111"/>
+    <circle cx="100" cy="90" r="5" fill="#111111"/>
     <rect x="54" y="112" width="52" height="16" rx="6" fill="#fda4af" stroke="#1f1510" stroke-width="2"/>
-    <line x1="54" y1="120" x2="106" y2="120" stroke="#1f1510" stroke-width="2"/>
-    <line x1="67" y1="112" x2="67" y2="128" stroke="#1f1510" stroke-width="1.5"/>
-    <line x1="80" y1="112" x2="80" y2="128" stroke="#1f1510" stroke-width="1.5"/>
-    <line x1="93" y1="112" x2="93" y2="128" stroke="#1f1510" stroke-width="1.5"/>
     <polygon points="56,112 46,129 62,124" fill="#ffffff" stroke="#1f1510" stroke-width="2"/>
     <polygon points="104,112 114,129 98,124" fill="#ffffff" stroke="#1f1510" stroke-width="2"/>
-    <path d="M62 136 L80 152 L98 136 Z" fill="#6b7280" stroke="#1f1510" stroke-width="2"/>
+  </svg>`,
+
+  nttMamuli: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140">
+    <path d="M70 16 L84 36 L70 46 L56 36 Z" fill="#d97706" stroke="#4a2a18" stroke-width="2.5"/>
+    <path d="M30 48 C18 76, 30 116, 62 122 L62 96 C48 92, 42 74, 48 60 L60 72 L60 44 Z" fill="#b45309" stroke="#3b1d0a" stroke-width="2.5"/>
+    <path d="M110 48 C122 76, 110 116, 78 122 L78 96 C92 92, 98 74, 92 60 L80 72 L80 44 Z" fill="#b45309" stroke="#3b1d0a" stroke-width="2.5"/>
+    <circle cx="70" cy="82" r="10" fill="#faf6ef" stroke="#b45309" stroke-width="3"/>
+    <circle cx="70" cy="82" r="4" fill="#7c2d12"/>
+    <polygon points="36,104 28,118 44,114" fill="#c9a227" stroke="#3b1d0a" stroke-width="1.5"/>
+    <polygon points="104,104 112,118 96,114" fill="#c9a227" stroke="#3b1d0a" stroke-width="1.5"/>
   </svg>`,
 
   sumatraGonjong: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 140">
@@ -231,8 +214,6 @@ const REGION_SVGS = {
     <path d="M44 36 Q64 68 80 54 Q96 68 116 36 Q102 74 96 82 L64 82 Q58 74 44 36 Z" fill="#d4af37" stroke="#5e0d1b" stroke-width="2"/>
     <rect x="46" y="92" width="68" height="32" rx="3" fill="#5e0d1b" stroke="#d4af37" stroke-width="2.5"/>
     <polygon points="80,96 90,108 80,120 70,108" fill="#d4af37"/>
-    <rect x="54" y="100" width="10" height="14" fill="#faf6ef"/>
-    <rect x="96" y="100" width="10" height="14" fill="#faf6ef"/>
   </svg>`,
 
   kalimantanTalawang: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160">
@@ -240,8 +221,6 @@ const REGION_SVGS = {
     <polygon points="60,22 84,38 84,122 60,138 36,122 36,38" fill="none" stroke="#faf6ef" stroke-width="2"/>
     <circle cx="60" cy="80" r="18" fill="#dc2626" stroke="#f59e0b" stroke-width="3"/>
     <circle cx="60" cy="80" r="7" fill="#faf6ef"/>
-    <path d="M60 32 L72 52 L60 62 L48 52 Z" fill="#f59e0b"/>
-    <path d="M60 128 L72 108 L60 98 L48 108 Z" fill="#f59e0b"/>
   </svg>`,
 
   papuaTifa: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 160">
@@ -251,17 +230,13 @@ const REGION_SVGS = {
     <ellipse cx="60" cy="28" rx="24" ry="6" fill="#faf6ef" stroke="#3b2314" stroke-width="2"/>
     <polygon points="60,44 72,56 60,68 48,56" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
     <polygon points="60,92 74,106 60,120 46,106" fill="none" stroke="#faf6ef" stroke-width="2.5"/>
-    <path d="M38 66 Q24 80 38 94" fill="none" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
   </svg>`
 };
 
-/**
- * 3. KONFIGURASI TEMA & ANIMASI 5 WILAYAH NUSANTARA
- */
 const REGION_THEMES = {
   all: {
     motifName: 'Ikon: Nusantara',
-    bannerText: '🌏 Menampilkan seluruh 7 sentra kriya kurasi dari 5 wilayah Nusantara',
+    bannerText: '🌏 Menampilkan seluruh 7 sentra kriya kurasi dari 6 wilayah Nusantara',
     contextText: 'Menampilkan seluruh 7 sentra wisata belanja budaya kurasi Nusantara.',
     contextIcon: '🌏',
     svgKeys: ['nusantara'],
@@ -275,13 +250,21 @@ const REGION_THEMES = {
     svgKeys: ['jawaGunungan', 'jawaKeris'],
     watermarkKey: 'jawaGunungan'
   },
-  'bali-ntt': {
-    motifName: 'Ikon: Topeng Leak / Barong Bali & Tenun Sumba',
-    bannerText: '👹 Bali & Nusa Tenggara — Animasi Topeng Leak / Barong Bali',
-    contextText: 'Menampilkan sentra kriya Bali & NTT: Pasar Seni Ubud (Gianyar) & Kampung Adat Prailiu (Sumba Timur).',
+  bali: {
+    motifName: 'Ikon: Topeng Barong / Leak Bali',
+    bannerText: '👹 Wilayah Bali — Animasi Topeng Barong / Leak Bali Bermahkota Emas',
+    contextText: 'Menampilkan sentra kriya Bali: Pasar Seni Ubud (Gianyar, Bali).',
     contextIcon: '👹',
     svgKeys: ['baliBarong'],
     watermarkKey: 'baliBarong'
+  },
+  ntt: {
+    motifName: 'Ikon: Ornamen Mamuli Sumba NTT',
+    bannerText: '🏺 Wilayah NTT — Animasi Ornamen Mamuli & Tenun Ikat Sumba Timur',
+    contextText: 'Menampilkan sentra kriya NTT: Kampung Adat Prailiu (Waingapu, Sumba Timur).',
+    contextIcon: '🏺',
+    svgKeys: ['nttMamuli'],
+    watermarkKey: 'nttMamuli'
   },
   sumatra: {
     motifName: 'Ikon: Atap Gonjong & Songket Emas',
@@ -292,10 +275,10 @@ const REGION_THEMES = {
     watermarkKey: 'sumatraGonjong'
   },
   kalimantan: {
-    motifName: 'Ikon: Perisai Talawang Dayak Borneo',
-    bannerText: '🛡️ Wilayah Kalimantan — Animasi Perisai Talawang & Kriya Sungai',
-    contextText: 'Menampilkan sentra kriya Kalimantan: Pasar Terapung Lok Baintan (Banjar, Kalimantan Selatan).',
-    contextIcon: '🛡️',
+    motifName: 'Ikon: Perisai Talawang & Permata Borneo',
+    bannerText: '💎 Wilayah Kalimantan — Animasi Perisai Talawang & Permata Martapura',
+    contextText: 'Menampilkan sentra kriya Kalimantan: Pasar Intan Martapura (Banjar, Kalimantan Selatan).',
+    contextIcon: '💎',
     svgKeys: ['kalimantanTalawang'],
     watermarkKey: 'kalimantanTalawang'
   },
@@ -309,9 +292,7 @@ const REGION_THEMES = {
   }
 };
 
-/**
- * 4. CLASS PARTIKEL KANVAS BERBASIS VEKTOR SVG DETAIL
- */
+// animasi partikel vektor
 class RegionalVectorParticleAnimator {
   constructor(canvasId) {
     this.canvas = document.getElementById(canvasId);
@@ -327,8 +308,7 @@ class RegionalVectorParticleAnimator {
   preloadSvgs() {
     Object.entries(REGION_SVGS).forEach(([key, svgString]) => {
       const img = new Image();
-      const encoded = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgString);
-      img.src = encoded;
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgString);
       this.imageCache[key] = img;
     });
   }
@@ -344,8 +324,7 @@ class RegionalVectorParticleAnimator {
     const theme = REGION_THEMES[regionKey] || REGION_THEMES.all;
     this.particles = [];
 
-    const count = 24;
-    for (let i = 0; i < count; i++) {
+    for (let i = 0; i < 24; i++) {
       const svgKey = theme.svgKeys[i % theme.svgKeys.length];
       this.particles.push({
         x: Math.random() * this.canvas.width,
@@ -386,9 +365,7 @@ class RegionalVectorParticleAnimator {
         this.ctx.translate(p.x, p.y);
         this.ctx.rotate(p.rotation);
         const aspect = img.naturalHeight && img.naturalWidth ? img.naturalHeight / img.naturalWidth : 1;
-        const w = p.size;
-        const h = p.size * aspect;
-        this.ctx.drawImage(img, -w / 2, -h / 2, w, h);
+        this.ctx.drawImage(img, -p.size / 2, -(p.size * aspect) / 2, p.size, p.size * aspect);
         this.ctx.restore();
       }
     });
@@ -403,9 +380,218 @@ class RegionalVectorParticleAnimator {
   }
 }
 
-/**
- * 5. APLIKASI UTAMA (OOP STATE MANAGEMENT & INTERACTIONS)
- */
+// chatbot
+class NusaBotAssistant {
+  constructor() {
+    this.windowEl = document.getElementById('chatbotWindow');
+    this.messagesEl = document.getElementById('chatbotMessages');
+    this.formEl = document.getElementById('chatbotForm');
+    this.inputEl = document.getElementById('chatbotInput');
+    this.toggleBtn = document.getElementById('chatbotToggleBtn');
+    this.closeBtn = document.getElementById('chatbotCloseBtn');
+    this.initialized = false;
+    this.bindEvents();
+  }
+
+  bindEvents() {
+    this.toggleBtn?.addEventListener('click', () => this.toggle());
+    this.closeBtn?.addEventListener('click', () => this.close());
+
+    this.formEl?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const text = this.inputEl.value.trim();
+      if (!text) return;
+      this.inputEl.value = '';
+      this.handleUserMessage(text);
+    });
+
+    document.querySelectorAll('.quick-reply-chip').forEach((chip) => {
+      chip.addEventListener('click', () => this.handleUserMessage(chip.dataset.msg));
+    });
+  }
+
+  toggle() {
+    this.windowEl.classList.contains('open') ? this.close() : this.open();
+  }
+
+  open() {
+    this.windowEl.classList.add('open');
+    this.windowEl.setAttribute('aria-hidden', 'false');
+    if (!this.initialized) {
+      this.initialized = true;
+      this.appendMessage(
+        'bot',
+        'Halo! Saya <strong>NusaBot</strong> 👋<br>Asisten virtual <em>Pasar Budaya Nusantara</em>. Silakan tanya seputar <strong>lokasi, jam buka, produk unggulan, tips belanja, atau cara reservasi</strong> di 7 sentra budaya kami.'
+      );
+    }
+    setTimeout(() => this.inputEl?.focus(), 200);
+  }
+
+  close() {
+    this.windowEl.classList.remove('open');
+    this.windowEl.setAttribute('aria-hidden', 'true');
+  }
+
+  handleUserMessage(text) {
+    this.appendMessage('user', text);
+    const typingEl = this.showTyping();
+
+    setTimeout(() => {
+      typingEl.remove();
+      const reply = this.generateReply(text);
+      this.appendMessage('bot', reply.html, reply.action);
+    }, 380);
+  }
+
+  appendMessage(sender, html, action = null) {
+    const div = document.createElement('div');
+    div.className = `chat-msg ${sender}`;
+    div.innerHTML = html;
+
+    if (action) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chat-action-btn';
+      btn.textContent = action.label;
+      btn.addEventListener('click', action.onClick);
+      div.appendChild(document.createElement('br'));
+      div.appendChild(btn);
+    }
+
+    this.messagesEl.appendChild(div);
+    this.messagesEl.scrollTop = this.messagesEl.scrollHeight;
+  }
+
+  showTyping() {
+    const div = document.createElement('div');
+    div.className = 'chat-msg bot';
+    div.innerHTML = '<div class="typing-dots"><span></span><span></span><span></span></div>';
+    this.messagesEl.appendChild(div);
+    this.messagesEl.scrollTop = this.messagesEl.scrollHeight;
+    return div;
+  }
+
+  hasWord(text, words) {
+    return words.some((w) => new RegExp(`\\b${w}\\b`, 'i').test(text));
+  }
+
+  generateReply(rawText) {
+    const q = rawText.toLowerCase().trim();
+
+    const isGreetingOnly =
+      this.hasWord(q, ['halo', 'hai', 'hello', 'hi', 'hey', 'p', 'ping', 'assalamualaikum', 'pagi', 'siang', 'sore', 'malam']) &&
+      q.split(/\s+/).length <= 3;
+
+    if (isGreetingOnly) {
+      return {
+        html: 'Halo juga! Mau cari info tentang <strong>Laweyan (Solo), Mulyoharjo (Jepara), Ubud (Bali), Prailiu (NTT), Tuan Kentang (Palembang), Martapura (Kalsel),</strong> atau <strong>Asei (Papua)</strong>?'
+      };
+    }
+
+    if (this.hasWord(q, ['makasih', 'terima kasih', 'thanks', 'thank', 'oke', 'sip', 'mantap'])) {
+      return {
+        html: 'Sama-sama! Kalau mau langsung menjadwalkan kunjungan, silakan klik tombol di bawah.',
+        action: {
+          label: 'Buka Form Reservasi',
+          onClick: () => {
+            this.close();
+            PasarBudayaApp.goToReservation();
+          }
+        }
+      };
+    }
+
+    if (this.hasWord(q, ['asli', 'palsu', 'bedanya', 'membedakan', 'cek', 'tips'])) {
+      if (this.hasWord(q, ['batik'])) {
+        return {
+          html: '<strong>Tips Cek Batik Tulis Asli:</strong><br>• Motif depan dan belakang tembus dengan warna hampir sama.<br>• Garis motif tidak 100% simetris karena digores manual dengan canting.<br>• Memiliki aroma khas malam (lilin batik) yang lembut.'
+        };
+      }
+      if (this.hasWord(q, ['intan', 'berlian', 'permata', 'batu'])) {
+        return {
+          html: '<strong>Tips Beli Intan / Permata Martapura:</strong><br>• Beli langsung di kios resmi yang menyediakan sertifikat keaslian.<br>• Cek kilau pantulan cahaya dan kejernihan batu.<br>• Anda bisa berkonsultasi langsung dengan penggosok lokal di <strong>Pasar Intan Martapura</strong>.'
+        };
+      }
+      return {
+        html: '<strong>Tips Cek Tenun Ikat Asli:</strong><br>• Warna depan dan belakang kain sama-sama kuat.<br>• Serat benang terasa sedikit tidak rata (tekstur tangan).<br>• Aroma pewarna alami akar mengkudu/nila lembut, tidak menyengat.'
+      };
+    }
+
+    const sentraKeywords = [
+      { id: 'laweyan-solo', words: ['laweyan', 'solo', 'surakarta', 'batik'] },
+      { id: 'mulyoharjo-jepara', words: ['jepara', 'mulyoharjo', 'ukir', 'ukiran', 'pahat', 'jati', 'patung'] },
+      { id: 'pasar-ubud-bali', words: ['bali', 'ubud', 'gianyar', 'anyaman', 'lukisan'] },
+      { id: 'prailiu-sumba', words: ['ntt', 'sumba', 'prailiu', 'waingapu', 'tenun', 'marapu'] },
+      { id: 'tuan-kentang-palembang', words: ['sumatra', 'sumatera', 'palembang', 'songket', 'jumputan', 'kentang', 'musi'] },
+      { id: 'martapura-intan', words: ['kalimantan', 'kalsel', 'banjar', 'martapura', 'intan', 'berlian', 'permata', 'batu mulia'] },
+      { id: 'kampung-asei-jayapura', words: ['papua', 'jayapura', 'sentani', 'asei', 'khombow', 'kulit kayu', 'noken'] }
+    ];
+
+    const matchedRule = sentraKeywords.find((rule) => this.hasWord(q, rule.words));
+    if (matchedRule) {
+      const dest = SENTRA_BUDAYA_DATA.find((d) => d.id === matchedRule.id);
+      if (dest) {
+        const askJam = this.hasWord(q, ['jam', 'buka', 'tutup', 'operasional', 'kapan']);
+        const askAlamat = this.hasWord(q, ['alamat', 'lokasi', 'dimana', 'di mana', 'letak', 'daerah']);
+        const askAktivitas = this.hasWord(q, ['apa aja', 'ngapain', 'aktivitas', 'kegiatan', 'workshop', 'beli apa']);
+
+        let html = `<strong>${dest.name}</strong> (${dest.regionLabel})<br>`;
+        if (askJam) {
+          html += `Jam operasional: <strong>${dest.jamBuka}</strong>.<br>`;
+        } else if (askAlamat) {
+          html += `Alamat: <strong>${dest.alamat}</strong>.<br>Jam buka: ${dest.jamBuka}.`;
+        } else if (askAktivitas) {
+          html += `Kriya unggulan: <strong>${dest.kriya}</strong>.<br>Aktivitas:<br>• ${dest.aktivitas.join('<br>• ')}`;
+        } else {
+          html += `${dest.deskripsi}<br><br>📍 <em>${dest.alamat}</em><br>🕒 <strong>${dest.jamBuka}</strong>`;
+        }
+
+        return {
+          html,
+          action: {
+            label: `Reservasi ke ${dest.name.split(',')[0]}`,
+            onClick: () => {
+              this.close();
+              PasarBudayaApp.selectDestinationForBooking(dest.name);
+            }
+          }
+        };
+      }
+    }
+
+    if (this.hasWord(q, ['jawa', 'daerah', 'wilayah', 'daftar', 'semua', 'rekomendasi', 'dimana'])) {
+      const listHtml = SENTRA_BUDAYA_DATA.map((d) => `• <strong>${d.name}</strong> — ${d.kriya}`).join('<br>');
+      return {
+        html: `Berikut <strong>7 sentra budaya</strong> yang tersedia di platform kami:<br>${listHtml}`
+      };
+    }
+
+    if (this.hasWord(q, ['reservasi', 'booking', 'pesan', 'daftar', 'jadwal', 'tiket', 'cara'])) {
+      return {
+        html: 'Cara reservasi kunjungan:<br>1. Klik tombol <strong>Buka Form Reservasi</strong>.<br>2. Isi nama, email, tanggal, jumlah pengunjung, dan pilih sentra.<br>3. Anda langsung mendapat kode booking <code>PBN-XXXXXX</code>.',
+        action: {
+          label: 'Buka Form Reservasi',
+          onClick: () => {
+            this.close();
+            PasarBudayaApp.goToReservation();
+          }
+        }
+      };
+    }
+
+    if (this.hasWord(q, ['jam', 'buka', 'tutup', 'operasional'])) {
+      return {
+        html: 'Jam buka rata-rata sentra adalah <strong>08.00 – 17.00 waktu setempat</strong> (Pasar Seni Ubud buka hingga 18.00 WITA). Sebutkan nama sentra/daerahnya untuk jadwal pastinya!'
+      };
+    }
+
+    return {
+      html: 'Saya belum menemukan jawaban untuk pertanyaan itu. Coba ketik lebih spesifik seperti:<br>• <em>"jam buka Ubud"</em><br>• <em>"alamat Kampung Laweyan"</em><br>• <em>"aktivitas di Martapura"</em><br>• <em>"tips cek intan asli"</em>'
+    };
+  }
+}
+
+// app utama
 class PasarBudayaApp {
   constructor() {
     this.state = {
@@ -417,6 +603,7 @@ class PasarBudayaApp {
     };
 
     this.particleAnimator = new RegionalVectorParticleAnimator('regionEffectCanvas');
+    this.chatbot = new NusaBotAssistant();
     this.bannerTimer = null;
     this.init();
   }
@@ -434,11 +621,11 @@ class PasarBudayaApp {
     this.setMinReservationDate();
   }
 
+  openChatbot() { this.chatbot.open(); }
+
   setMinReservationDate() {
     const tglInput = document.getElementById('tgl');
-    if (tglInput) {
-      tglInput.min = new Date().toISOString().split('T')[0];
-    }
+    if (tglInput) tglInput.min = new Date().toISOString().split('T')[0];
   }
 
   populateDestinationSelect() {
@@ -489,13 +676,10 @@ class PasarBudayaApp {
       });
     });
 
-    const searchInput = document.getElementById('destinasiSearch');
-    if (searchInput) {
-      searchInput.addEventListener('input', (e) => {
-        this.state.searchQuery = e.target.value.toLowerCase().trim();
-        this.renderDestinations();
-      });
-    }
+    document.getElementById('destinasiSearch')?.addEventListener('input', (e) => {
+      this.state.searchQuery = e.target.value.toLowerCase().trim();
+      this.renderDestinations();
+    });
 
     document.querySelectorAll('.galeri-filter-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -513,20 +697,15 @@ class PasarBudayaApp {
       const idx = parseInt(col.dataset.index, 10);
       itemEl.addEventListener('click', () => this.openLightbox(idx));
       itemEl.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          this.openLightbox(idx);
-        }
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); this.openLightbox(idx); }
       });
     });
 
     document.getElementById('lightboxPrev')?.addEventListener('click', () => {
-      const nextIdx = (this.state.lightboxIndex - 1 + GALERI_ITEMS_DATA.length) % GALERI_ITEMS_DATA.length;
-      this.updateLightboxContent(nextIdx);
+      this.updateLightboxContent((this.state.lightboxIndex - 1 + GALERI_ITEMS_DATA.length) % GALERI_ITEMS_DATA.length);
     });
     document.getElementById('lightboxNext')?.addEventListener('click', () => {
-      const nextIdx = (this.state.lightboxIndex + 1) % GALERI_ITEMS_DATA.length;
-      this.updateLightboxContent(nextIdx);
+      this.updateLightboxContent((this.state.lightboxIndex + 1) % GALERI_ITEMS_DATA.length);
     });
     document.addEventListener('keydown', (e) => {
       const lbModal = document.getElementById('galeriLightboxModal');
@@ -537,16 +716,11 @@ class PasarBudayaApp {
     });
 
     const form = document.getElementById('formReservasi');
-    if (form) {
-      form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        if (!form.checkValidity()) {
-          form.classList.add('was-validated');
-          return;
-        }
-        this.handleReservationSubmit(form);
-      });
-    }
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!form.checkValidity()) { form.classList.add('was-validated'); return; }
+      this.handleReservationSubmit(form);
+    });
 
     document.getElementById('clearHistoryBtn')?.addEventListener('click', () => {
       this.state.reservations = [];
@@ -558,29 +732,23 @@ class PasarBudayaApp {
     document.getElementById('bookWishlistBtn')?.addEventListener('click', () => {
       if (this.state.wishlist.length > 0) {
         const firstDest = SENTRA_BUDAYA_DATA.find((d) => d.id === this.state.wishlist[0]);
-        if (firstDest) {
-          PasarBudayaApp.selectDestinationForBooking(firstDest.name);
-        }
+        if (firstDest) PasarBudayaApp.selectDestinationForBooking(firstDest.name);
       }
     });
 
     window.addEventListener('scroll', () => {
-      const nav = document.getElementById('mainNavbar');
-      if (nav) {
-        nav.classList.toggle('scrolled', window.scrollY > 80);
-      }
+      document.getElementById('mainNavbar')?.classList.toggle('scrolled', window.scrollY > 80);
     });
   }
 
   applyRegionTheme(regionKey, triggerAnimation = true) {
     const theme = REGION_THEMES[regionKey] || REGION_THEMES.all;
-    const section = document.getElementById('destinasi');
-    const watermark = document.getElementById('regionWatermark');
+    document.getElementById('destinasi')?.setAttribute('data-active-region', regionKey);
     const contextIcon = document.getElementById('regionContextIcon');
     const contextText = document.getElementById('regionContextText');
     const motifTag = document.getElementById('regionMotifTag');
+    const watermark = document.getElementById('regionWatermark');
 
-    if (section) section.setAttribute('data-active-region', regionKey);
     if (contextIcon) contextIcon.textContent = theme.contextIcon;
     if (contextText) contextText.textContent = theme.contextText;
     if (motifTag) motifTag.textContent = theme.motifName;
@@ -604,9 +772,7 @@ class PasarBudayaApp {
     banner.textContent = text;
     banner.classList.add('show');
     clearTimeout(this.bannerTimer);
-    this.bannerTimer = setTimeout(() => {
-      banner.classList.remove('show');
-    }, 2900);
+    this.bannerTimer = setTimeout(() => banner.classList.remove('show'), 2900);
   }
 
   renderDestinations() {
@@ -688,9 +854,7 @@ class PasarBudayaApp {
           <div><strong><i class="bi bi-clock me-1 text-coklat"></i> Jam Operasional:</strong> ${item.jamBuka}</div>
         </div>
         <h6 class="fw-bold text-coklat small text-uppercase">Aktivitas Wisata Belanja:</h6>
-        <ul class="small mb-4">
-          ${item.aktivitas.map((act) => `<li>${act}</li>`).join('')}
-        </ul>
+        <ul class="small mb-4">${item.aktivitas.map((act) => `<li>${act}</li>`).join('')}</ul>
         <div class="d-flex gap-2">
           <button type="button" class="btn btn-gold rounded-pill px-4 fw-semibold" data-bs-dismiss="modal" onclick="PasarBudayaApp.selectDestinationForBooking('${item.name}')">
             Jadwalkan Kunjungan ke Sini
@@ -702,8 +866,7 @@ class PasarBudayaApp {
       </div>
     `;
 
-    const modal = new bootstrap.Modal(document.getElementById('detailDestinasiModal'));
-    modal.show();
+    new bootstrap.Modal(document.getElementById('detailDestinasiModal')).show();
   }
 
   toggleWishlist(id) {
@@ -725,17 +888,11 @@ class PasarBudayaApp {
     const badge = document.getElementById('wishlistBadge');
     const container = document.getElementById('wishlistItemsContainer');
     const bookBtn = document.getElementById('bookWishlistBtn');
-
     if (badge) badge.textContent = this.state.wishlist.length;
     if (!container) return;
 
     if (this.state.wishlist.length === 0) {
-      container.innerHTML = `
-        <div class="text-center py-4 bg-white rounded-3 border">
-          <i class="bi bi-bookmark text-muted fs-2 d-block mb-2"></i>
-          <p class="small text-muted mb-0">Belum ada sentra budaya yang disimpan.</p>
-        </div>
-      `;
+      container.innerHTML = `<div class="text-center py-4 bg-white rounded-3 border"><i class="bi bi-bookmark text-muted fs-2 d-block mb-2"></i><p class="small text-muted mb-0">Belum ada sentra budaya yang disimpan.</p></div>`;
       bookBtn?.classList.add('d-none');
       return;
     }
@@ -752,9 +909,7 @@ class PasarBudayaApp {
               <h6 class="mb-1 fw-bold small">${item.name}</h6>
               <p class="mb-0 text-muted" style="font-size:0.78rem;">${item.kriya}</p>
             </div>
-            <button type="button" class="btn btn-sm btn-outline-danger rounded-circle" onclick="app.toggleWishlist('${item.id}')" title="Hapus">
-              <i class="bi bi-trash"></i>
-            </button>
+            <button type="button" class="btn btn-sm btn-outline-danger rounded-circle" onclick="app.toggleWishlist('${item.id}')" title="Hapus"><i class="bi bi-trash"></i></button>
           </div>
         `;
       })
@@ -763,8 +918,7 @@ class PasarBudayaApp {
 
   openLightbox(index) {
     this.updateLightboxContent(index);
-    const modal = new bootstrap.Modal(document.getElementById('galeriLightboxModal'));
-    modal.show();
+    new bootstrap.Modal(document.getElementById('galeriLightboxModal')).show();
   }
 
   updateLightboxContent(index) {
@@ -785,15 +939,9 @@ class PasarBudayaApp {
     const jenis = document.getElementById('jenisKunjungan').value;
 
     const kodeBooking = 'PBN-' + Math.floor(100000 + Math.random() * 900000);
-    const tglFormatted = new Date(tgl).toLocaleDateString('id-ID', {
-      weekday: 'long',
-      day: 'numeric',
-      month: 'long',
-      year: 'numeric'
-    });
+    const tglFormatted = new Date(tgl).toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 
-    const record = { kodeBooking, nama, email, destinasi, tglFormatted, jumlah, jenis };
-    this.state.reservations.unshift(record);
+    this.state.reservations.unshift({ kodeBooking, nama, email, destinasi, tglFormatted, jumlah, jenis });
     localStorage.setItem('pbn_reservations', JSON.stringify(this.state.reservations.slice(0, 5)));
 
     const hasilEl = document.getElementById('hasilReservasi');
@@ -823,10 +971,7 @@ class PasarBudayaApp {
     const list = document.getElementById('riwayatReservasiList');
     if (!wrapper || !list) return;
 
-    if (this.state.reservations.length === 0) {
-      wrapper.classList.add('d-none');
-      return;
-    }
+    if (this.state.reservations.length === 0) { wrapper.classList.add('d-none'); return; }
 
     wrapper.classList.remove('d-none');
     list.innerHTML = this.state.reservations
@@ -846,35 +991,24 @@ class PasarBudayaApp {
   }
 
   initCounters() {
-    const animateCounter = (el) => {
-      const target = parseInt(el.dataset.target, 10);
-      const duration = 1200;
-      const steps = 40;
-      let step = 0;
-
-      const timer = setInterval(() => {
-        step++;
-        const progress = 1 - Math.pow(1 - step / steps, 3);
-        el.textContent = Math.round(target * progress);
-        if (step >= steps) {
-          clearInterval(timer);
-          el.textContent = target;
-        }
-      }, duration / steps);
-    };
-
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            animateCounter(entry.target);
-            observer.unobserve(entry.target);
+            const el = entry.target;
+            const target = parseInt(el.dataset.target, 10);
+            let step = 0;
+            const timer = setInterval(() => {
+              step++;
+              el.textContent = Math.round(target * (1 - Math.pow(1 - step / 40, 3)));
+              if (step >= 40) { clearInterval(timer); el.textContent = target; }
+            }, 30);
+            observer.unobserve(el);
           }
         });
       },
       { threshold: 0.5 }
     );
-
     document.querySelectorAll('.stat-number').forEach((el) => observer.observe(el));
   }
 
@@ -883,27 +1017,22 @@ class PasarBudayaApp {
     const toastBody = document.getElementById('appToastBody');
     if (!toastEl || !toastBody) return;
     toastBody.textContent = message;
-    const toast = bootstrap.Toast.getOrCreateInstance(toastEl, { delay: 3000 });
-    toast.show();
+    bootstrap.Toast.getOrCreateInstance(toastEl, { delay: 3000 }).show();
   }
 
   static goToReservation() {
-    const section = document.getElementById('reservasi');
-    section?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    document.getElementById('reservasi')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     setTimeout(() => document.getElementById('nama')?.focus(), 600);
   }
 
   static selectDestinationForBooking(destName) {
     const select = document.getElementById('destinasiSelect');
-    if (select) {
-      select.value = destName;
-    }
+    if (select) select.value = destName;
     PasarBudayaApp.goToReservation();
   }
 
   static filterRegionFromFooter(regionKey) {
-    const btn = document.querySelector(`.region-btn[data-region="${regionKey}"]`);
-    btn?.click();
+    document.querySelector(`.region-btn[data-region="${regionKey}"]`)?.click();
   }
 }
 
